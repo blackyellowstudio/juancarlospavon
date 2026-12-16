@@ -100,3 +100,13 @@ h1,h2,h3{letter-spacing:-.03em;line-height:1.08;margin:0}
  .skills-grid{grid-template-columns:1fr;gap:28px}.strip{grid-template-columns:repeat(3,1fr)}
 }
 @media (max-width:560px){.top nav{gap:16px}.top nav a{font-size:14px}.name{font-size:15px}.meta{flex-direction:column;gap:2px}.wrap{width:calc(100% - 36px)}}
+.other-h{font-size:22px;font-weight:700;margin:70px 0 20px;color:var(--muted)}
+.grid.others{grid-template-columns:repeat(3,1fr);gap:20px}
+.card.small .thumb{aspect-ratio:4/3;border-radius:16px}.card.small .meta h3{font-size:17px}.card.small .meta span{font-size:14px}
+.case-body h2{font-size:clamp(26px,3vw,36px);font-weight:800;margin:30px 0 16px}
+.gallery.phones .wrap{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.gallery.phones figure{background:var(--tint,#fff);border-radius:22px}
+@media (max-width:900px){.grid.others{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.grid.others{grid-template-columns:1fr}}
+.grid.others .card:first-child{grid-column:auto}.grid.others .card:first-child .thumb{aspect-ratio:4/3}
+.grid.others{grid-template-columns:repeat(2,1fr)}
